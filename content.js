@@ -24,7 +24,7 @@ window.PORTFOLIO = {
     { value: 3,  suffix: "+", fr: "ans d'expérience Odoo",   en: "years of Odoo experience" },
     { value: 5,  suffix: "",  fr: "versions maîtrisées",      en: "versions mastered" },
     { value: 4,  suffix: "",  fr: "entreprises & clients",    en: "companies & clients" },
-    { value: 6,  suffix: "",  fr: "modules présentés",        en: "featured modules" }
+    { value: 7,  suffix: "",  fr: "modules présentés",        en: "featured modules" }
   ],
 
   /* ---- Ce que je fais ---- */
@@ -136,6 +136,21 @@ window.PORTFOLIO = {
         en: ["Automatic product import", "Duplicate EAN / SKU checks", "Price and stock synchronization", "Website publication rules"]
       },
       tags: ["Python", "REST API", "Cron", "Website"],
+      link: ""
+    },
+    {
+      icon: "globe",
+      version: "Odoo 19",
+      title: { fr: "Real Estate G — Site immobilier", en: "Real Estate G — Property Website" },
+      text: {
+        fr: "Deux modules Odoo 19 (cœur + thème) pour publier un site immobilier complet : recherche de biens, carte, fiches détaillées, profils d'agents et pages personnalisables.",
+        en: "Two Odoo 19 modules (core + theme) to publish a complete real estate website: property search, map, detailed listings, agent profiles and customizable pages."
+      },
+      features: {
+        fr: ["Recherche de biens avec carte interactive", "15 équipements pour filtrer les annonces", "Profils d'agents et avis validés par l'administrateur", "Constructeur de pages : 78 blocs prêts à l'emploi", "Adapté au mobile, avec version arabe (RTL)"],
+        en: ["Property search with an interactive map", "15 amenities to filter listings", "Agent profiles and reviews approved by the admin", "Page builder: 78 ready-to-use blocks", "Mobile-friendly, with Arabic (RTL) version"]
+      },
+      tags: ["Python", "QWeb", "Website Builder", "Leaflet", "RTL"],
       link: ""
     },
     {
