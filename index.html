@@ -167,6 +167,11 @@ section.block{padding-block:104px 0}
 .more{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:14px;text-decoration:none}
 .more svg.i{width:16px;height:16px;transition:transform .2s}
 .more:hover svg.i{transform:translateX(3px)}
+.card .shot{display:block;width:calc(100% + 52px);max-width:none;margin:-26px -26px 2px;aspect-ratio:16/9;object-fit:cover;border-bottom:1px solid var(--line)}
+.card.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);column-gap:36px;row-gap:14px;align-content:center;padding:28px}
+.card.wide > *{grid-column:2}
+.card.wide .shot{grid-column:1;grid-row:1/span 8;width:100%;margin:0;align-self:center;border:1px solid var(--line);border-radius:14px}
+.card.wide .tags{margin-top:0}
 .card.featured{grid-column:span 2;grid-row:span 2;background:var(--navy);color:var(--on-navy);border-color:transparent;padding:36px}
 .card.featured::before{content:"";position:absolute;inset:0;background:radial-gradient(520px 320px at 100% 0%, rgba(94,125,255,.32), transparent 60%),radial-gradient(400px 260px at 0% 100%, rgba(212,163,74,.18), transparent 60%);pointer-events:none}
 .card.featured > *{position:relative}
@@ -255,6 +260,9 @@ footer .wrap{padding-block:22px calc(22px + env(safe-area-inset-bottom,0px));bor
   .projects{grid-template-columns:repeat(2,minmax(0,1fr))}
   .card.featured{grid-row:auto}
   .cred{grid-template-columns:1fr}
+  .card.wide{grid-template-columns:1fr}
+  .card.wide > *,.card.wide .shot{grid-column:1}
+  .card.wide .shot{grid-row:auto;margin:-28px -28px 2px;width:calc(100% + 56px);border:0;border-bottom:1px solid var(--line);border-radius:0}
 }
 @media (max-width:900px){
   .hero .wrap,.contact .wrap{grid-template-columns:1fr}
@@ -517,8 +525,9 @@ footer .wrap{padding-block:22px calc(22px + env(safe-area-inset-bottom,0px));bor
 
     $("projects").innerHTML = P.projects.map(function(p,i){
       var feats = p.features ? (p.features[lang]||p.features.fr) : [];
-      return '<article class="card rv'+(p.featured?" featured":"")+'" style="--d:'+(i*.06)+'s">'+
+      return '<article class="card rv'+(p.featured?" featured":"")+(p.wide?" wide":"")+'" style="--d:'+(i*.06)+'s">'+
         (p.featured?'<span class="flag">'+ic("star")+u.featured+'</span>':'')+
+        (p.image?'<img class="shot" src="'+esc(p.image)+'" alt="'+esc(t(p.title))+'" loading="lazy">':'')+
         '<div class="card-top"><div class="icon-tile">'+ic(p.icon)+'</div><span class="ver">'+esc(t(p.version))+'</span></div>'+
         '<h3>'+esc(t(p.title))+'</h3><p class="desc">'+esc(t(p.text))+'</p>'+
         (feats.length?'<ul class="features">'+feats.map(function(f){return '<li>'+ic("check")+'<span>'+esc(f)+'</span></li>';}).join("")+'</ul>':'')+
