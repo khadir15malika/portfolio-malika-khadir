@@ -63,7 +63,7 @@ window.PORTFOLIO = {
       period: { fr: "Sept. 2025 — aujourd'hui", en: "Sep 2025 — present" },
       type:   { fr: "Temps plein", en: "Full-time" },
       role:   { fr: "Développeuse Odoo", en: "Odoo Developer" },
-      org: "SoftG Europe",
+      org: "SoftG",
       points: {
         fr: ["Développement et maintenance de modules personnalisés sous Odoo 16.",
              "Personnalisation du site web et des modules standards selon les besoins métiers.",
