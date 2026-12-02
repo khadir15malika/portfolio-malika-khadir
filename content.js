@@ -125,7 +125,7 @@ window.PORTFOLIO = {
     {
       featured: true,
       icon: "plug",
-      version: "Odoo 16",
+      version: "Odoo 16 · 17 · 18 · 19",
       title: { fr: "Intégration API fournisseur", en: "Supplier API Integration" },
       text: {
         fr: "Connexion d'Odoo au catalogue d'un fournisseur pour automatiser l'import et la mise à jour des produits sur le site e-commerce.",
@@ -155,15 +155,15 @@ window.PORTFOLIO = {
     },
     {
       icon: "type",
-      version: "Odoo 16 · 17 · 19",
+      version: "Odoo 15 · 16 · 17 · 18 · 19 · 20",
       title: { fr: "Live Font Studio", en: "Live Font Studio" },
       text: {
         fr: "Personnalisation de la typographie du backend et du site web avec Google Fonts.",
         en: "Customize backend and website typography with Google Fonts."
       },
       features: {
-        fr: ["Application immédiate", "Réinitialisation en un clic", "Compatible 3 versions"],
-        en: ["Instant preview", "One-click reset", "Works on 3 versions"]
+        fr: ["Application immédiate", "Réinitialisation en un clic", "Compatible 6 versions"],
+        en: ["Instant preview", "One-click reset", "Works on 6 versions"]
       },
       tags: ["JavaScript", "Assets"],
       link: ""
