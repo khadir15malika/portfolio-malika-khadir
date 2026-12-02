@@ -123,22 +123,6 @@ window.PORTFOLIO = {
   /* ---- Projets (featured: true = grande carte mise en avant) ---- */
   projects: [
     {
-      featured: true,
-      icon: "plug",
-      version: "Odoo 16 · 17 · 18 · 19",
-      title: { fr: "Intégration API fournisseur", en: "Supplier API Integration" },
-      text: {
-        fr: "Connexion d'Odoo au catalogue d'un fournisseur pour automatiser l'import et la mise à jour des produits sur le site e-commerce.",
-        en: "Connecting Odoo to a supplier catalogue to automate product import and updates on the e-commerce website."
-      },
-      features: {
-        fr: ["Import automatique des produits", "Contrôle des doublons EAN / SKU", "Synchronisation des prix et du stock", "Règles de publication sur le site web"],
-        en: ["Automatic product import", "Duplicate EAN / SKU checks", "Price and stock synchronization", "Website publication rules"]
-      },
-      tags: ["Python", "REST API", "Cron", "Website"],
-      link: ""
-    },
-    {
       icon: "globe",
       version: "Odoo 19",
       title: { fr: "Real Estate G — Site immobilier", en: "Real Estate G — Property Website" },
@@ -154,6 +138,21 @@ window.PORTFOLIO = {
       link: ""
     },
     {
+      icon: "plug",
+      version: "Odoo 16 · 17 · 18 · 19",
+      title: { fr: "Intégration API fournisseur", en: "Supplier API Integration" },
+      text: {
+        fr: "Connexion d'Odoo au catalogue d'un fournisseur pour automatiser l'import et la mise à jour des produits sur le site e-commerce.",
+        en: "Connecting Odoo to a supplier catalogue to automate product import and updates on the e-commerce website."
+      },
+      features: {
+        fr: ["Import automatique des produits", "Contrôle des doublons EAN / SKU", "Synchronisation des prix et du stock", "Règles de publication sur le site web"],
+        en: ["Automatic product import", "Duplicate EAN / SKU checks", "Price and stock synchronization", "Website publication rules"]
+      },
+      tags: ["Python", "REST API", "Cron", "Website"],
+      link: "https://apps.odoo.com/apps/modules/19.0/supplier_api_integration"
+    },
+    {
       icon: "type",
       version: "Odoo 15 · 16 · 17 · 18 · 19 · 20",
       title: { fr: "Live Font Studio", en: "Live Font Studio" },
@@ -166,7 +165,7 @@ window.PORTFOLIO = {
         en: ["Instant preview", "One-click reset", "Works on 6 versions"]
       },
       tags: ["JavaScript", "Assets"],
-      link: ""
+      link: "https://apps.odoo.com/apps/modules/20.0/font_studio"
     },
     {
       icon: "chart",
