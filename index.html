@@ -216,6 +216,7 @@ section.block{padding-block:104px 0}
 .cert .flag{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#E7C27A;display:flex;align-items:center;gap:8px}
 .cert h3{font-size:24px;color:#fff;margin-top:8px}
 .cert .meta{color:var(--on-navy-muted);font-size:14.5px;margin-top:6px}
+.cert .btn{align-self:flex-start}
 .cert p{color:var(--on-navy-muted);font-size:15px;border-top:1px solid rgba(255,255,255,.12);padding-top:18px}
 .edu{display:grid;gap:14px}
 .edu-item{display:flex;gap:18px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px 24px;transition:box-shadow .3s, transform .3s}
@@ -457,7 +458,7 @@ footer .wrap{padding-block:22px calc(22px + env(safe-area-inset-bottom,0px));bor
         exp_eyebrow:"Parcours",exp_title:"Expérience professionnelle",exp_text:"Plus de trois ans à développer, migrer et personnaliser Odoo pour des entreprises et des clients en Algérie et en Europe.",now:"En poste",
         proj_eyebrow:"Réalisations",proj_title:"Projets sélectionnés",proj_text:"Des modules concrets, conçus pour répondre à de vrais besoins métier.",featured:"Projet phare",see:"Voir le projet",
         skills_eyebrow:"Expertise",skills_title:"Compétences techniques",skills_text:"Un socle solide en développement Odoo, Python et bases de données.",
-        edu_eyebrow:"Diplômes",edu_title:"Certification & formation",cert_flag:"Certification officielle",score:"score",
+        edu_eyebrow:"Diplômes",edu_title:"Certification & formation",cert_flag:"Certification officielle",cert_view:"Voir le certificat",score:"score",
         contact_eyebrow:"Contact",contact_title:"Parlons de votre projet Odoo",contact_text:"Un module à développer, une migration à planifier ou un processus à automatiser ? Écrivez-moi, je réponds rapidement.",
         email:"E-mail",phone:"Téléphone",copy:"Copier",copied:"Copié ✓",footer:"Développeuse Odoo · Tizi Ouzou, Algérie",
         roles:["Python","Migration de modules","Intégration d'API","Rapports QWeb","Consultante fonctionnelle"]},
@@ -470,7 +471,7 @@ footer .wrap{padding-block:22px calc(22px + env(safe-area-inset-bottom,0px));bor
         exp_eyebrow:"Career",exp_title:"Professional experience",exp_text:"Over three years developing, migrating and customizing Odoo for companies and clients in Algeria and Europe.",now:"Current",
         proj_eyebrow:"Work",proj_title:"Selected projects",proj_text:"Concrete modules built to answer real business needs.",featured:"Featured project",see:"See the project",
         skills_eyebrow:"Expertise",skills_title:"Technical skills",skills_text:"A solid foundation in Odoo development, Python and databases.",
-        edu_eyebrow:"Degrees",edu_title:"Certification & education",cert_flag:"Official certification",score:"score",
+        edu_eyebrow:"Degrees",edu_title:"Certification & education",cert_flag:"Official certification",cert_view:"View certificate",score:"score",
         contact_eyebrow:"Contact",contact_title:"Let's talk about your Odoo project",contact_text:"A module to build, a migration to plan or a process to automate? Write to me, I reply quickly.",
         email:"Email",phone:"Phone",copy:"Copy",copied:"Copied ✓",footer:"Odoo Developer · Tizi Ouzou, Algeria",
         roles:["Python","Module migration","API integration","QWeb reports","Functional consultant"]}
@@ -545,7 +546,8 @@ footer .wrap{padding-block:22px calc(22px + env(safe-area-inset-bottom,0px));bor
       '<div class="seal"><div class="ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="track" cx="60" cy="60" r="52"/><circle class="val" cx="60" cy="60" r="52" style="stroke-dashoffset:'+off+'"/></svg>'+
       '<b><span>'+fmtScore(c.score)+'<small>'+u.score+'</small></span></b></div>'+
       '<div><div class="flag">'+ic("award")+u.cert_flag+'</div><h3>'+esc(c.title)+'</h3><div class="meta">'+esc(c.issuer)+' · '+esc(t(c.date))+'</div></div></div>'+
-      '<p>'+esc(t(c.text))+'</p>';
+      '<p>'+esc(t(c.text))+'</p>'+
+      (c.file?'<a class="btn ghost" href="'+esc(c.file)+'" target="_blank" rel="noopener">'+ic("award")+u.cert_view+'</a>':'');
     $("cert").classList.add("rv");
 
     $("edu").innerHTML = P.education.map(function(e){
