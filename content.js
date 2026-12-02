@@ -125,7 +125,7 @@ window.PORTFOLIO = {
     {
       wide: true,          // grande carte sur toute la largeur
       icon: "globe",
-      image: "img/real-estate-g.jpg",
+      image: "real-estate-g.jpg",
       version: "Odoo 19",
       title: { fr: "Real Estate G — Site immobilier", en: "Real Estate G — Property Website" },
       text: {
