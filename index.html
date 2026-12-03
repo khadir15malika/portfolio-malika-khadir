@@ -498,7 +498,7 @@ footer .wrap{padding-block:22px calc(22px + env(safe-area-inset-bottom,0px));bor
 
     var ctas = '<a class="btn primary" href="#contact">'+ic("mail")+u.cta_contact+'</a>'+
                '<a class="btn ghost" href="#projets">'+u.cta_projects+ic("arrow")+'</a>';
-    if(S.cvFile) ctas += '<a class="btn ghost" href="'+esc(S.cvFile)+'" target="_blank" rel="noopener">'+ic("download")+u.cta_cv+'</a>';
+    if(t(S.cvFile)) ctas += '<a class="btn ghost" href="'+esc(t(S.cvFile))+'" target="_blank" rel="noopener">'+ic("download")+u.cta_cv+'</a>';
     $("ctas").innerHTML = ctas;
 
     var c = P.certification;
