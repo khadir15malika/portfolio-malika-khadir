@@ -263,7 +263,7 @@ window.PORTFOLIO = {
     issuer: "Odoo S.A.",
     date: { fr: "Avril 2026", en: "April 2026" },
     score: 72.5,
-    file: "CERTIFICAT_ODOO_19.pdf",       // fichier PDF placé à côté de index.html — "" pour masquer le bouton
+    file: "Certification.pdf",       // fichier PDF placé à côté de index.html — "" pour masquer le bouton
     text: { fr: "Certification officielle couvrant la configuration fonctionnelle des applications Odoo 19.",
             en: "Official certification covering the functional configuration of Odoo 19 applications." }
   },
