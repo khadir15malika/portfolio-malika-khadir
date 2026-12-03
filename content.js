@@ -14,7 +14,7 @@ window.PORTFOLIO = {
     phone: "+213 658 45 54 69",          // mettre "" pour masquer le numéro
     linkedin: "https://www.linkedin.com/in/malika-b3657b212",
     github: "",                            // ex. "https://github.com/votre-nom" — "" pour masquer
-    cvFile: "CV_MALIKA_KHADIR.pdf",                            // ex. "cv-malika-khadir.pdf" (fichier placé à côté de index.html) — "" pour masquer
+    cvFile: { fr: "CV_MALIKA_KHADIR.pdf", en: "CV_MALIKA_KHADIR_EN.pdf" },                            // ex. "cv-malika-khadir.pdf" (fichier placé à côté de index.html) — "" pour masquer
     photo: "",                             // ex. "photo.jpg" (fichier placé à côté de index.html) — "" = initiales
     available: true                        // false pour retirer le badge "Disponible"
   },
